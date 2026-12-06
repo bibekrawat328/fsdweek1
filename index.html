@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub | Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <h1>StudyHub</h1>
+      <p>CS Student Learning Platform</p>
+    </div>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <ul class="nav-links">
+        <li><a href="#modules">Modules</a></li>
+        <li><a href="#resources">Study Guides</a></li>
+        <li><a href="#media">Lectures</a></li>
+        <li><a href="#announcements">Announcements</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-layout">
+    <main>
+      <section class="hero">
+        <div class="hero-text">
+          <h2>Master Full-Stack Development</h2>
+          <p>Access curated lecture notes, code references, video walkthroughs, and audio summaries designed for undergraduate Computer Science students.</p>
+          <a href="#modules" class="btn">Browse Modules</a>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://picsum.photos/seed/codingdesk/600/360" alt="Laptop displaying HTML and CSS code on a study desk">
+          <figcaption>Weekly hands-on labs build real-world full-stack skills.</figcaption>
+        </figure>
+      </section>
+
+      <section id="modules" class="content-section">
+        <h2>Core Modules</h2>
+        <div class="card-grid">
+          <article class="card featured-card">
+            <img src="https://picsum.photos/seed/frontend/600/300" alt="Responsive website layout wireframes on a monitor">
+            <div class="card-body">
+              <span class="tag">5CS045 · Featured</span>
+              <h3>Full Stack Web Development</h3>
+              <p>Learn semantic HTML5, modern CSS layouts (Flexbox & Grid), PHP, MySQL, and web security fundamentals.</p>
+              <a href="https://www.w3schools.com/html/" target="_blank" rel="noopener">Open HTML & CSS Docs &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/database/400/240" alt="Database schema diagram showing connected tables">
+            <div class="card-body">
+              <span class="tag">Database</span>
+              <h3>Relational Databases & SQL</h3>
+              <p>Normalization, ER diagrams, joins, and PDO prepared statements for secure data access.</p>
+              <a href="https://www.w3schools.com/sql/" target="_blank" rel="noopener">Review SQL Reference &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/backend/400/240" alt="Server-side PHP code displayed in a text editor">
+            <div class="card-body">
+              <span class="tag">Backend</span>
+              <h3>Server-Side PHP</h3>
+              <p>Build dynamic pages, handle form submissions, manage sessions, and structure MVC apps.</p>
+              <a href="https://www.php.net/manual/en/" target="_blank" rel="noopener">Visit PHP Manual &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/gitworkflow/400/240" alt="Version control branching workflow illustration">
+            <div class="card-body">
+              <span class="tag">Workflow</span>
+              <h3>Git & Server Deployment</h3>
+              <p>Track weekly progress with Git branches and deploy live projects via SSH and SCP.</p>
+              <a href="https://docs.github.com/en" target="_blank" rel="noopener">Read GitHub Docs &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="resources" class="content-section">
+        <h2>Quick Study Guides</h2>
+        <div class="resource-flex">
+          <article class="resource-box">
+            <h3>HTML5 Semantic Checklist</h3>
+            <ul>
+              <li>Use <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, and <code>&lt;footer&gt;</code> for landmarks.</li>
+              <li>Group related content with <code>&lt;section&gt;</code> and standalone items with <code>&lt;article&gt;</code>.</li>
+              <li>Reserve <code>&lt;div&gt;</code> strictly for styling wrappers.</li>
+            </ul>
+          </article>
+          <article class="resource-box">
+            <h3>Flexbox vs. CSS Grid</h3>
+            <ul>
+              <li><strong>Flexbox:</strong> Best for 1D layouts (navbars, button rows, centering).</li>
+              <li><strong>CSS Grid:</strong> Best for 2D layouts (card galleries, page shells with sidebars).</li>
+              <li><strong>Mobile-First:</strong> Style for small screens first, then add <code>min-width</code> media queries.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="media" class="content-section">
+        <h2>Multimedia Learning Hub</h2>
+        <div class="media-grid">
+          <article class="media-card">
+            <h3>Video Tutorial: Responsive Design Basics</h3>
+            <p>Watch this short sample clip demonstrating video embedding with native browser controls.</p>
+            <video controls width="100%">
+              <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+              Your browser does not support the HTML5 video element.
+            </video>
+          </article>
+
+          <article class="media-card">
+            <h3>Audio Summary: Week 1 Key Takeaways</h3>
+            <p>Listen to the quick audio recap covering semantic tags, Flexbox, and Grid.</p>
+            <audio controls>
+              <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+              Your browser does not support the HTML5 audio element.
+            </audio>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <aside id="announcements" class="sidebar">
+      <section class="sidebar-block">
+        <h2>Announcements</h2>
+        <ul>
+          <li><strong>Week 1 Workshop:</strong> Deploy to <code>~/workshops/week1/</code> and push to GitHub.</li>
+          <li><strong>Homework:</strong> Complete Flexbox Froggy (1–24) and CSS Grid Garden (1–28).</li>
+          <li><strong>Week 7 Exam:</strong> Practical MySQL + PHP assessment (30%).</li>
+        </ul>
+      </section>
+
+      <section class="sidebar-block">
+        <h2>Useful Links</h2>
+        <ul class="link-list">
+          <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs</a></li>
+          <li><a href="https://www.w3schools.com/css/" target="_blank" rel="noopener">W3Schools CSS</a></li>
+          <li><a href="https://flexboxfroggy.com/" target="_blank" rel="noopener">Flexbox Froggy</a></li>
+          <li><a href="https://cssgridgarden.com/" target="_blank" rel="noopener">CSS Grid Garden</a></li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 StudyHub · 5CS045 Full Stack Web Development Workshop</p>
+  </footer>
+
+</body>
+</html>
