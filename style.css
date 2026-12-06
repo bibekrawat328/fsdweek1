@@ -365,3 +365,10 @@ a:hover {
     grid-column: span 2;
   }
 }
+.total-time {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #e5e7eb;
+  color: #111827;
+  font-size: 1rem;
+}
